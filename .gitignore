@@ -1,0 +1,116 @@
+# Gradle
+.gradle/
+build/
+*/build/
+*/build/
+!src/main/**/build/
+
+# Local configuration
+local.properties
+*.iml
+.idea/
+*.iws
+*.ipr
+out/
+
+# Android
+*.apk
+*.ap_
+*.aab
+*.so
+*.jar
+*.class
+*.dex
+*.o
+*.obj
+*.orig
+*.pyc
+*.rbc
+*.swp
+*.tmp
+*.log
+*.cache
+
+# NDK
+.cxx/
+.cmake/
+*.cmake
+CMakeFiles/
+CMakeCache.txt
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDE
+*.swp
+*~.nib
+local.properties
+.idea/
+*.iml
+*.iws
+*.ipr
+.gradle/
+build/
+.cxx/
+
+# Android Studio
+*.hprof
+*.pid
+*.retry
+*.testlog
+*.log
+captures/
+externalNativeBuild/
+
+# IntelliJ
+*.iml
+.idea/
+out/
+
+# VS Code
+.vscode/
+
+# Keystore
+*.jks
+*.keystore
+
+# Generated files
+generated/
+*.generated.java
+
+# DataStore / Room
+*.db
+*.db-journal
+
+# Maia models (large files - use Git LFS if needed)
+app/src/main/assets/models/*.tflite
+
+# Stockfish source (downloaded at build time)
+app/src/main/cpp/stockfish/src/
+app/src/main/cpp/stockfish/tests/
+app/src/main/cpp/stockfish/scripts/
+app/src/main/cpp/stockfish/*.txt
+app/src/main/cpp/stockfish/*.md
+app/src/main/cpp/stockfish/*.cff
+app/src/main/cpp/stockfish/AUTHORS
+app/src/main/cpp/stockfish/CONTRIBUTING.md
+app/src/main/cpp/stockfish/Copying.txt
+!app/src/main/cpp/stockfish/.gitkeep
+
+# Signing
+signing.properties
+keystore.properties
+
+# Secrets
+*.properties
+!gradle.properties
+!project.properties
+
+# Crashlytics / Firebase
+google-services.json
+
+# Distribution
+dist/
