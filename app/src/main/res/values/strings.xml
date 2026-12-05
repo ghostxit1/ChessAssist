@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ChessAssist</string>
+    <string name="accessibility_service_name">ChessAssist Analysis</string>
+    <string name="accessibility_service_description">Provides real-time chess engine analysis and move suggestions</string>
+</resources>
